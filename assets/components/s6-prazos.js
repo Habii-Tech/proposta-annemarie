@@ -1,6 +1,6 @@
 document.getElementById('slides-container').insertAdjacentHTML('beforeend', `
 <!-- S6 — PRAZOS -->
-<section class="slide w-full min-h-screen relative overflow-hidden flex flex-col bg-white" id="s6" data-i="7">
+<section class="slide w-full min-h-screen relative overflow-hidden flex flex-col bg-white" id="s6" data-i="6">
   <div class="absolute top-0 left-0 right-0 h-[72px] flex items-center justify-between px-[34px] z-10 overflow-visible">
     <img src="assets/images/logotipo_branco.png" alt="Habii.tech" style="height:150px;width:auto;display:block;padding-left:0;">
     <span class="text-[11px] font-bold tracking-[.1em] uppercase text-[#8FA398]">Cronograma</span>
@@ -25,7 +25,7 @@ document.getElementById('slides-container').insertAdjacentHTML('beforeend', `
           </div>
         </div>
         <div style="margin-top:24px;padding-top:24px;border-top:1px solid rgba(53,224,122,.15);">
-          <div style="font-size:15px;color:rgba(255,255,255,.55);line-height:1.5;">App mobile + Painel web completo</div>
+          <div style="font-size:15px;color:rgba(255,255,255,.55);line-height:1.5;">Plataforma web completa · Admin + Aluno</div>
         </div>
       </div>
       <div class="flex flex-col gap-[14px] flex-1">
@@ -55,7 +55,7 @@ document.getElementById('slides-container').insertAdjacentHTML('beforeend', `
       <div class="flex-shrink-0 mt-[3px]">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1DB954" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
       </div>
-      <div class="text-[15px] text-[#374840] leading-[1.75] italic">"Trabalharemos com sprints de 1 a 2 semanas. A cada final de sprint, você recebe uma versão funcional do app para <strong class="text-[#0C1410] not-italic font-bold">avaliar e dar feedback</strong> antes de seguirmos."</div>
+      <div class="text-[15px] text-[#374840] leading-[1.75] italic">"Trabalharemos com sprints de 1 a 2 semanas. A cada final de sprint, você recebe uma versão funcional da plataforma para <strong class="text-[#0C1410] not-italic font-bold">avaliar e dar feedback</strong> antes de seguirmos."</div>
     </div>
     <div class="flex items-center justify-between mt-4 p-[13px_18px] bg-[#F4F8F5] border border-[#DDE8E2] rounded-[10px]">
       <span class="text-[13px] text-[#8FA398]">* Prazos podem variar conforme aprovação de requisitos adicionais.</span>
