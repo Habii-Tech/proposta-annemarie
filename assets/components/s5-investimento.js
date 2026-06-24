@@ -44,6 +44,14 @@ document.getElementById("slides-container").insertAdjacentHTML(
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#158A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
             <span class="text-[12.5px] font-semibold text-[#1B5E20]">Upload de exames</span>
           </div>
+          <div class="flex items-center gap-[10px] bg-[#F0FDF4] border border-[#BBF7D0] rounded-[12px] px-3 py-[11px]">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#158A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+            <span class="text-[12.5px] font-semibold text-[#1B5E20]">Monetização (assinaturas)</span>
+          </div>
+          <div class="flex items-center gap-[10px] bg-[#F0FDF4] border border-[#BBF7D0] rounded-[12px] px-3 py-[11px]">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#158A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0"><polyline points="20 6 9 17 4 12"/></svg>
+            <span class="text-[12.5px] font-semibold text-[#1B5E20]">Landing page (bônus)</span>
+          </div>
         </div>
       </div>
 

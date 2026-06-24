@@ -31,9 +31,13 @@ document.getElementById('slides-container').insertAdjacentHTML('beforeend', `
           <div class="si flex items-baseline gap-3 text-[15px] text-[#374840] py-[9px] font-medium border-b border-[#E8F0EB] leading-[1.35]">Gestão de pacientes</div>
           <div class="si flex items-baseline gap-3 text-[15px] text-[#374840] py-[9px] font-medium border-b border-[#E8F0EB] leading-[1.35]">Gestão de documentos (exames)</div>
           <div class="si flex items-baseline gap-3 text-[15px] text-[#374840] py-[9px] font-medium border-b border-[#E8F0EB] leading-[1.35]">Gestão de anamnese (modelos / passo a passo)</div>
-          <div class="si grid grid-cols-[auto_1fr] gap-x-3 gap-y-2 items-baseline text-[15px] text-[#374840] py-[11px] font-medium leading-[1.35]">
+          <div class="si grid grid-cols-[auto_1fr] gap-x-3 gap-y-2 items-baseline text-[15px] text-[#374840] py-[11px] font-medium border-b border-[#E8F0EB] leading-[1.35]">
             <span>Gestão de medicamentos &amp; compostos</span>
             <span class="col-start-2 font-normal text-[13px] text-[#5C6E64] bg-[#F0FDF4] border border-[#BBF7D0] rounded-[10px] px-3 py-2 leading-[1.5]">Criação dos <strong class="text-[#158A3E] font-semibold">compostos</strong> apresentados no curso. Ex.: <strong class="text-[#0C1410]">Composto do sono</strong> = B12 + C + D.</span>
+          </div>
+          <div class="si grid grid-cols-[auto_1fr] gap-x-3 gap-y-2 items-baseline text-[15px] text-[#374840] py-[11px] font-medium leading-[1.35]">
+            <span>Gestão de assinaturas &amp; acessos</span>
+            <span class="col-start-2 font-normal text-[13px] text-[#5C6E64] leading-[1.5]">Controle de quem tem <strong class="text-[#374840] font-semibold">acesso ativo</strong> à plataforma — base da <strong class="text-[#374840] font-semibold">monetização</strong> via mensalidade dos alunos.</span>
           </div>
         </div>
       </div>
